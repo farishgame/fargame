@@ -290,5 +290,7 @@ window.FARISH_GAMES=[
   {"id":"g-mxsvbal2-1ez4om0","title":"World War Z: Aftermath","cover":"covers/g-mxsvbal2-1ez4om0-7q2uxd.jpg","size":"13 GB","gb":13,"sizeSource":"Data ukuran diisi admin"},
   {"id":"g-mxsvdxb7-15024ox","title":"God of War: Sons of Sparta","cover":"covers/g-mxsvdxb7-15024ox-aeq4h6.jpg","size":"6 GB","gb":6,"sizeSource":"Data ukuran diisi admin"},
   {"id":"g-mxsvgiy6-rhhkwt","title":"Grand Theft Auto Trilogy","cover":"covers/g-mxsvgiy6-rhhkwt-11gjqzn.jpg","size":"45 GB","gb":45,"sizeSource":"Data ukuran diisi admin"},
-  {"id":"g-mxsvifud-1gfpbip","title":"The Warriors","cover":"covers/g-mxsvifud-1gfpbip-1gwp850.jpg","size":"3 GB","gb":3,"sizeSource":"Data ukuran diisi admin"}
+  {"id":"g-mxsvifud-1gfpbip","title":"The Warriors","cover":"covers/g-mxsvifud-1gfpbip-1gwp850.jpg","size":"3 GB","gb":3,"sizeSource":"Data ukuran diisi admin"},
+  {"id":"g-mxsvqbgl-5etabh","title":"#FC 27 UPDATE SEASON WINTER","cover":"covers/g-mxsvqbgl-5etabh-14yp7mz.jpg","size":"63 GB","gb":63,"sizeSource":"Data ukuran diisi admin"},
+  {"id":"g-mxsvx79p-cpd3mn","title":"#PES 2027 WINTER SEASON","cover":"covers/g-mxsvx79p-cpd3mn-17ampde.jpg","size":"91 GB","gb":91,"sizeSource":"Data ukuran diisi admin"}
 ];
